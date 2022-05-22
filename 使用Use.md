@@ -17,8 +17,8 @@ Use plugin to register recipe has strong expansion and more functions!​If nece
  3. Use it like common crafting table
 
 # 配置文件内注册合成表Register in configuration
- 1. 打开```plugins\BluestarCraft\recipe.yml```
- 1. Open ```plugins\BluestarCraft\recipe.yml```
+ 打开```plugins\BluestarCraft\recipe.yml```
+ Open```plugins\BluestarCraft\recipe.yml```
 ```yaml
 #这是默认的文件This is the default
 shaped: #有序的合成表shaped recipe
